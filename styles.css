@@ -1,0 +1,65 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+}
+
+#top-half{
+  background-color: rgb(12, 12, 13);
+  height: 16em;
+  text-align: center;
+  padding-top: 2%;
+}
+#acronym{
+  color: rgb(152, 152, 18);
+}
+h1{
+  color: white;
+  
+}
+#career{
+  display: flex;
+   color: rgb(152, 152, 18);
+}
+.line{
+  width: 25%;
+  height: .6px;
+  margin-top: 3%;
+  background-color: rgb(152, 152, 18);
+  border-color: rgb(152, 152, 18);
+
+}
+.icons{
+  color: rgb(152, 152, 18);
+}
+ul li p{
+  color: white;
+}
+#contact{
+  display: flex;
+  justify-content: center;
+}
+#contact li{
+  list-style-type: none;
+}
+.breaks{
+  padding:0.8em;
+}
+
+/*bottom page*/
+#profile{
+  display: flex;
+  margin-top: 1.4em;
+}
+#profile-image{
+  width: 12em;
+  padding: .6em;
+  border-radius: 50%;
+}
+#profile-text{
+  margin-top: 3em;
+  padding-left: 1em;
+}
+#line2{
+  width: 95%;
+  height: .6px;
+  background-color: black;
+}
