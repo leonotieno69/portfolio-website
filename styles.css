@@ -63,3 +63,29 @@ ul li p{
   height: .6px;
   background-color: black;
 }
+#outer-box{
+  display: flex;
+}
+#left-box{
+  width: 30%;
+  text-align: center;
+}
+#right-box{
+  border-left: solid black;
+  text-align: center;
+}
+
+.list-skills{
+  text-align: left;
+}
+.list-skills li {
+  list-style-type: circle;
+}
+#project-list{
+  text-align: left;
+}
+#project-list li{
+  list-style-type: upper-roman;
+  font-weight: bold;
+  font-size: 1.2em;
+}
